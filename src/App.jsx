@@ -3,7 +3,7 @@ import Catalogue from './Catalogue.jsx';
 
 export default function App() {
   const [catalogueVisible, setCatalogueVisible] = useState(true);
-
+ const [filter,setFilter]=setState('all')
   return (
     <main>
       <h1>Catalogue de matériel</h1>
